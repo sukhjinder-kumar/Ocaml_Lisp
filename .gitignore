@@ -1,0 +1,27 @@
+# Dune build directory
+_build/
+
+# OCaml artifacts
+*.cmi
+*.cmo
+*.cmx
+*.obj
+*.o
+*.a
+*.lib
+*.so
+*.dll
+*.exe
+
+# Merlin configuration (if not using dune's automatic merlin)
+.merlin
+
+# Opam artifacts
+*.install
+
+# Editor backups
+*~
+*.swp
+
+# OS specific
+.DS_Store

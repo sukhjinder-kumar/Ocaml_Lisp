@@ -1,0 +1,8 @@
+(library
+ (name lispy))
+
+(menhir
+ (modules parser))
+
+(ocamllex
+ lexer)
